@@ -1,0 +1,50 @@
+/* CompactFabrication Theme
+ * Design language: Industrial, utilitarian, amber-on-dark.
+ * Think submarine control room meets factory floor.
+ */
+
+[data-theme="compact-fabrication"] {
+    /* Background */
+    --color-bg-primary: #0a0800;
+    --color-bg-secondary: #141005;
+    --color-bg-panel: #1e1a0a;
+
+    /* Text */
+    --color-text-primary: #ffc832;
+    --color-text-secondary: #c89628;
+    --color-text-muted: #6e5518;
+
+    /* Accent & Status */
+    --color-accent: #ff9600;
+    --color-warning: #ffd700;
+    --color-critical: #ff3200;
+    --color-status-ok: #96c800;
+    --color-status-warn: #ffd700;
+    --color-status-crit: #ff3200;
+
+    /* Borders */
+    --color-border: #3c3210;
+
+    /* Tactical Display */
+    --color-tactical-self: #96c800;
+    --color-tactical-friendly: #ffc832;
+    --color-tactical-hostile: #ff3200;
+    --color-tactical-unknown: #6e5518;
+
+    /* Typography */
+    --font-primary: 'Share Tech Mono', 'Courier New', monospace;
+    --font-secondary: 'Rajdhani', 'Arial Narrow', sans-serif;
+    --font-mono: 'Share Tech Mono', 'Courier New', monospace;
+
+    /* Geometry & Motion */
+    --border-style: 1px solid var(--color-border);
+    --border-radius: 2px;
+    --animation-speed: 150ms;
+    --panel-texture: repeating-linear-gradient(
+        0deg,
+        transparent,
+        transparent 2px,
+        rgba(255, 200, 50, 0.03) 2px,
+        rgba(255, 200, 50, 0.03) 4px
+    );
+}

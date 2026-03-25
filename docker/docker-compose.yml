@@ -1,0 +1,39 @@
+# Starburn Online — Development Database Services
+# Usage: docker compose -f docker/docker-compose.yml up -d
+
+services:
+  cockroachdb:
+    image: cockroachdb/cockroach:latest-v25.2
+    container_name: starburn-cockroachdb
+    command: start-single-node --insecure --store=attrs=ssd,path=/cockroach/cockroach-data
+    ports:
+      - "26257:26257"
+      - "8080:8080"
+    volumes:
+      - cockroach-data:/cockroach/cockroach-data
+    healthcheck:
+      test: ["CMD", "cockroach", "sql", "--insecure", "-e", "SELECT 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  scylladb:
+    image: scylladb/scylla:2025.3
+    container_name: starburn-scylladb
+    command: --smp 2 --memory 1G --overprovisioned 1
+    ports:
+      - "9042:9042"
+      - "9142:9142"
+      - "10000:10000"
+    volumes:
+      - scylla-data:/var/lib/scylla
+    healthcheck:
+      test: ["CMD", "cqlsh", "-e", "DESCRIBE KEYSPACES"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+
+volumes:
+  cockroach-data:
+  scylla-data:

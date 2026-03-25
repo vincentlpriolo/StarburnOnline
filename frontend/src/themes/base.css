@@ -1,0 +1,45 @@
+/* Starburn Online — Base Theme
+ * Defines the complete custom property contract.
+ * All styled components reference these tokens exclusively.
+ * Manufacturer themes override via [data-theme] selectors.
+ */
+
+:root {
+    /* Background */
+    --color-bg-primary: #0a0a0f;
+    --color-bg-secondary: #12121a;
+    --color-bg-panel: #1a1a25;
+
+    /* Text */
+    --color-text-primary: #e0e0e0;
+    --color-text-secondary: #a0a0a0;
+    --color-text-muted: #606060;
+
+    /* Accent & Status */
+    --color-accent: #4a9eff;
+    --color-warning: #ffaa00;
+    --color-critical: #ff4444;
+    --color-status-ok: #44ff88;
+    --color-status-warn: #ffaa00;
+    --color-status-crit: #ff4444;
+
+    /* Borders */
+    --color-border: #2a2a35;
+
+    /* Tactical Display */
+    --color-tactical-self: #44ff88;
+    --color-tactical-friendly: #4a9eff;
+    --color-tactical-hostile: #ff4444;
+    --color-tactical-unknown: #888888;
+
+    /* Typography */
+    --font-primary: 'Segoe UI', system-ui, sans-serif;
+    --font-secondary: 'Segoe UI', system-ui, sans-serif;
+    --font-mono: 'Cascadia Code', 'Fira Code', monospace;
+
+    /* Geometry & Motion */
+    --border-style: 1px solid var(--color-border);
+    --border-radius: 4px;
+    --animation-speed: 200ms;
+    --panel-texture: none;
+}

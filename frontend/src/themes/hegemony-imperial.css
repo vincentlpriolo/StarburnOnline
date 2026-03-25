@@ -1,0 +1,49 @@
+/* HegemonImperialYards Theme
+ * Design language: Naval command, authoritarian grandeur, navy and gold.
+ * Think flagship bridge of an imperial navy.
+ */
+
+[data-theme="hegemony-imperial"] {
+    /* Background */
+    --color-bg-primary: #080c14;
+    --color-bg-secondary: #0e1424;
+    --color-bg-panel: #141e34;
+
+    /* Text */
+    --color-text-primary: #d4c896;
+    --color-text-secondary: #a09060;
+    --color-text-muted: #5a5040;
+
+    /* Accent & Status */
+    --color-accent: #c8a832;
+    --color-warning: #e0a020;
+    --color-critical: #c83232;
+    --color-status-ok: #32c878;
+    --color-status-warn: #e0a020;
+    --color-status-crit: #c83232;
+
+    /* Borders */
+    --color-border: #2a3454;
+
+    /* Tactical Display */
+    --color-tactical-self: #32c878;
+    --color-tactical-friendly: #4a78c8;
+    --color-tactical-hostile: #c83232;
+    --color-tactical-unknown: #5a5a6a;
+
+    /* Typography */
+    --font-primary: 'Cinzel', 'Palatino', serif;
+    --font-secondary: 'Exo 2', 'Trebuchet MS', sans-serif;
+    --font-mono: 'Fira Code', 'Consolas', monospace;
+
+    /* Geometry & Motion */
+    --border-style: 1px solid var(--color-border);
+    --border-radius: 0px;
+    --animation-speed: 300ms;
+    --panel-texture: linear-gradient(
+        180deg,
+        rgba(200, 168, 50, 0.02) 0%,
+        transparent 50%,
+        rgba(200, 168, 50, 0.02) 100%
+    );
+}
