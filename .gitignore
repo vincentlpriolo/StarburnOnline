@@ -1,0 +1,17 @@
+# Rust
+backend/target/
+
+# Environment
+.env
+.env.local
+
+# Docker volumes
+docker/data/
+
+# Editor
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
